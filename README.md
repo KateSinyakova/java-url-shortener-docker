@@ -1,5 +1,7 @@
 # URL Shortener
 
+[![Java CI](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci.yml/badge.svg)](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci.yml)
+
 Консольное Java-приложение для сокращения URL-адресов.
 
 ## Функциональность
@@ -148,3 +150,26 @@
 ## Назначение проекта
 
 Проект разработан в образовательных целях для изучения Java, объектно-ориентированного программирования, работы с коллекциями, файловой системой, многопоточностью и автоматическим тестированием.
+
+## Непрерывная интеграция (CI)
+
+В проекте настроена автоматическая проверка кода
+с помощью GitHub Actions.
+
+При каждом push и pull request выполняются:
+
+- компиляция проекта;
+- запуск тестов JUnit 5;
+- сборка JAR-файла;
+- проверка стиля кода с помощью Checkstyle.
+
+Окружение: Ubuntu, Java 21 (Eclipse Temurin), Maven.
+
+Команда полной проверки проекта:
+
+```bash
+mvn clean verify
+```
+
+Конфигурация CI находится в `.github/workflows/ci.yml`.
+Правила линтера описаны в `checkstyle.xml`.
