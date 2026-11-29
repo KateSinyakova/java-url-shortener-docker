@@ -2,7 +2,6 @@ package org.example;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
-import java.time.Duration;
 
 public class ShortLink {
 
