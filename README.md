@@ -1,6 +1,6 @@
 # URL Shortener
 
-[![Java CI](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci.yml/badge.svg)](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci.yml)
+[![Java CI/CD](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci-cd.yml)
 
 Консольное Java-приложение для сокращения URL-адресов.
 
@@ -151,19 +151,27 @@
 
 Проект разработан в образовательных целях для изучения Java, объектно-ориентированного программирования, работы с коллекциями, файловой системой, многопоточностью и автоматическим тестированием.
 
+
 ## Непрерывная интеграция (CI)
 
-В проекте настроена автоматическая проверка кода
+В проекте настроена автоматическая сборка и проверка кода
 с помощью GitHub Actions.
 
 При каждом push и pull request выполняются:
 
+- подготовка окружения Java 21;
+- восстановление кеша зависимостей Maven;
 - компиляция проекта;
 - запуск тестов JUnit 5;
 - сборка JAR-файла;
-- проверка стиля кода с помощью Checkstyle.
+- проверка стиля кода с помощью Checkstyle;
+- сохранение JAR-файла в разделе Artifacts.
 
-Окружение: Ubuntu, Java 21 (Eclipse Temurin), Maven.
+Кеширование зависимостей Maven позволяет ускорить
+повторные сборки проекта.
+
+Собранный JAR-файл доступен для скачивания
+на странице успешного запуска GitHub Actions.
 
 Команда полной проверки проекта:
 
@@ -171,5 +179,5 @@
 mvn clean verify
 ```
 
-Конфигурация CI находится в `.github/workflows/ci.yml`.
+Конфигурация CI находится в `.github/workflows/ci-cd.yml`.
 Правила линтера описаны в `checkstyle.xml`.
