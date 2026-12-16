@@ -1,6 +1,6 @@
 # URL Shortener
 
-[![Java CI/CD](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/KateSinyakova/java-url-shortener/actions/workflows/ci-cd.yml)
+[![Java CI/CD](https://github.com/KateSinyakova/java-url-shortener-docker/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/KateSinyakova/java-url-shortener-docker/actions/workflows/ci-cd.yml)
 
 Консольное Java-приложение для сокращения URL-адресов.
 
